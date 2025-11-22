@@ -1,0 +1,304 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Roboto&display=swap");
+
+.Margin {
+  margin-left: 150px;
+  margin-right: 150px;
+}
+body {
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  font-family: "League Spartan";
+}
+.back {
+  background-color: white;
+}
+.bgrimage {
+  background-image: url(/img/Vector\ 39.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+}
+.H_IT_Definition {
+  color: #fff;
+  text-align: center;
+  font-family: "League Spartan";
+  padding-top: 10%;
+  font-size: 100px;
+  font-weight: 900;
+}
+p.p1 {
+  color: #000;
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 2rem;
+  font-weight: 100;
+  font-family: "League Spartan";
+  margin-left: 150px;
+  margin-right: 150px;
+}
+b {
+  font-weight: 700;
+}
+
+/* <!-- COURSES --> */
+
+.hidden {
+  display: none;
+}
+
+.DEFINITION_IT {
+  display: flex;
+  flex-direction: column;
+  padding-left: 10%;
+}
+.H2_Program_Offered {
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 100px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  margin-left: 250px;
+  margin-right: 250px;
+}
+.H3_Year {
+  font-family: "League Spartan";
+  color: #ff003d;
+  font-size: 30px;
+  padding: 7px;
+  text-align: justify;
+  margin-left: 250px;
+  margin-right: 250px;
+}
+ul.jobs {
+  width: 100%;
+}
+.button_DropDown {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.p0 {
+  color: #fff;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 70px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+}
+.courses {
+  font-size: 1.5rem;
+  margin-left: 250px;
+  margin-right: 250px;
+}
+ul.courses li.liCourse {
+  list-style-type: none;
+  color: black;
+  margin: 5px 5px 25px 5px;
+}
+
+ul.courses li:before {
+  content: "\25C6";
+  display: inline-block;
+  width: 1em;
+  margin-right: 0.5em;
+}
+/* <!-- END_COURSES --> */
+/* <!-- Possible JOBS --> */
+.P_container {
+  background: #333;
+  padding-top: 130px;
+  padding-bottom: 130px;
+}
+
+.p2 {
+  background-color: #333;
+  color: #fbfbfb;
+  padding: 7px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+.p3 {
+  background-color: #333;
+  color: #fbfbfb;
+  padding: 7px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.p4 {
+  background-color: #333;
+  color: #fbfbfb;
+  padding: 7px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+.p5 {
+  background-color: #333;
+  color: #fbfbfb;
+  padding: 7px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+.p6 {
+  background-color: #333;
+  color: #fbfbfb;
+  padding: 7px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+.p7 {
+  background-color: #333;
+  color: #fbfbfb;
+  padding: 7px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+.p8 {
+  background-color: #333;
+  color: #fbfbfb;
+  padding: 7px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+/* <!-- END Possible JOBS --> */
+
+.Broad_Field {
+  margin: 0 125px;
+  font-size: 1.5rem;
+  color: #fbfbfb;
+  text-wrap: wrap;
+}
+
+/* GET IN TOUCH FORM */
+.Get_In_Touch {
+  background-color: #60061b;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  margin: 0 auto;
+  margin-top: 20px;
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+}
+.getintouch {
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 70px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  text-align: center;
+}
+.we {
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 100% */
+  text-align: center;
+}
+.Pcontainer {
+  background: #fff;
+}
+
+p {
+  color: #f4f4f4;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+  color: #f4f4f4;
+}
+
+input,
+textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+button.GET_Button {
+  font-family: "League Spartan";
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  cursor: pointer;
+  padding: 10px 20px 5px 20px;
+  border: none;
+  background-color: #60061b;
+
+  transition: all 0.4s;
+  color: #ffff;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 15px;
+  font-style: normal;
+  line-height: normal;
+  height: 50px;
+  width: 100%;
+  background: linear-gradient(326deg, #ff003d 18.69%, #d9d9d9 145.24%);
+  border: none;
+}
+
+button.GET_Button:hover,
+button.GET_Button:focus {
+  background: linear-gradient(326deg, #ff003d 50.69%, #d9d9d9 200.24%);
+  box-shadow: 0px 4px 21px 8px rgba(255, 0, 61, 0.5);
+}
+/* GET_INTOUCH_FORM_END */
+
+@media screen and (max-width: 768px) {
+  .DEFINITION_IT {
+    margin-left: 0;
+  }
+  .H2_Program_Offered {
+    margin-left: 0;
+    font-size: 51px;
+  }
+  .H3_Year {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .courses {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  p.p1 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  ul.jobs {
+    padding-left: 0;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .DEFINITION_IT {
+    padding-left: 0;
+  }
+  .Broad_Field {
+    margin: 0;
+  }
+  .Get_In_Touch {
+    display: block;
+    justify-content: center;
+    align-items: center;
+  }
+}

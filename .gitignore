@@ -1,0 +1,17 @@
+/.npm/
+/.npmrc
+/node_modules/
+.DS_Store
+/.vscode/
+.vnc/
+.nvm/
+.zsh_sessions/
+.zprofile.pysave
+/.cache/
+/*.log
+.idea/
+/.env
+/.env.local
+.DS_Store
+img/
+MP4/

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <title>ITS EXPLORER</title>
+  <link rel="icon" href="/img/W_Logo.png" type="IMG/icon">
+  <link rel="stylesheet" href="/CSS/OrderForm.css">
+  <link rel="stylesheet" href="/CSS/Home.css">
+  <script src="/JavaScript/OrderForm.js"></script>
+</head>
+
+<body>
+  <article>
+    <div class="ITS_Shop_Background">
+      <div class="Nav">
+        <nav class="navbar navbar-expand-xl">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="/HTML/Home.html">
+              <figure>
+                <img class="logo" src="/img/W_Logo.png" width="40" height="40" />
+              </figure>
+            </a>
+            <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+              <span><img class="Image_icon" src="/img/Frame 4.png" alt="Frame 4"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+              <div class="Nav_Content Margin_Nav">
+                <ul class="navbar-nav">
+                  <li class="Nav_Item">
+                    <a href="/HTML/Home.html">Home</a>
+                  </li>
+                  <li class="Nav_Item">
+                    <a href="/HTML/AboutUS.html">About Us</a>
+                  </li>
+                  <li class="Nav_Item">
+                    <a href="/HTML/Academics.html">Academics</a>
+                  </li>
+                  <li class="Nav_Item" id="Nav_Item_End">
+                    <a class="Nav_Active" href="/HTML/ITS_Shop.html">ITS Shop</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+        </nav>
+      </div>
+      <!-- NAVIGATION BAR END -->
+  </article>
+
+  <article>
+    <div class="container">
+      <div class="container_Shop">
+        <div class="row">
+          <div class="col-xl-6 margin_Shop">
+            <span class="center">
+
+              <div class="First_White_Container">
+
+                <img class="First_White_Container_Image" src="/img/Black_IT_Shirt.png" alt="black_ITshirt"
+                  id="shirtImage" />
+              </div>
+              <div class="Second_White_Container">
+                <img id="ToteImage" class="First_White_Container_Image" src="/img/ToteBagV1.png" alt="Tote bag">
+              </div>
+            </span>
+
+          </div>
+          </span>
+
+          </span>
+
+
+          <div class="col-xl-6">
+            <span class="center">
+              <div class="ITSShop_Container">
+                <h1>ITS SHOP</h1>
+                <form id="orderform">
+                  <label for="items">Select Merchandise:</label>
+                  <select id="items" onchange="changeMerch()">
+                    <option value="kITSune Shirt">kITSune Shirt</option>
+                    <option value="Tote Bag">Tote Bag</option>
+                  </select>
+
+
+                  <div id="colorSection">
+                    <label for="color">Select Color:</label>
+                    <select id="color" onchange="updateShirtImage()">
+                      <option value="Black">Black</option>
+                      <option value="White">White</option>
+                    </select>
+                  </div>
+
+                  <div id="versionSection" style="display: none;">
+                    <label for="version">Select Version:</label>
+                    <select id="version" onchange="updateToteImage()">
+                      <option value="Version 1">Version 1</option>
+                      <option value="Version 2">Version 2</option>
+                    </select>
+                  </div>
+
+
+                  <label for="size" id="sizeLabel">Select Size:</label>
+                  <select id="size">
+                    <option value="Extra Small" id="Extra Small">XS - ₱350.00</option>
+                    <option value="Small" id="Small">S - ₱350.00</option>
+                    <option value="Medium" id="Medium">M - ₱350.00</option>
+                    <option value="Large" id="Large">L - ₱350.00</option>
+                    <option value="Extra Large" id="Extra Large">XL - ₱350.00</option>
+                    <option value="2X Large" id="2X Large">2XL - ₱370.00</option>
+                    <option value="3X Large" id="3X Large">3XL - ₱370.00</option>
+                    <option value="5X Large" id="5X Large">5XL - ₱370.00</option>
+                  </select>
+
+                  <br>
+                  <button class="orderbutton" type="button" onclick="addToCart()">Order</button>
+                </form>
+              </div>
+            </span>
+          </div>
+        </div>
+      </div>
+      <br><br><br><br><br><br><br><br><br>
+
+    </div>
+  </article>
+
+
+  <footer>
+    <div class="ITS_Shop_Footer">
+      <div class="Contact_information">
+        <!-- bootstrap INSERT -->
+        <div class="container-fluid" id="footer_margin">
+          <div class="row">
+
+            <div class="col-lg-4">
+
+              <ul class="Information_footer">
+                <h3 class="footer_header">Contact Information</h3>
+                <!-- ADDRESS INFORMATION -->
+                <ul class="Address">
+                  <li class="Footer_hover_Address">
+                    <address>
+                      <a class="AAddress" href="https://maps.app.goo.gl/5vXqEQiC3P9e2g6L7">
+                        Old Municipal Site, Burgos St, Brgy. VII, Poblacion,<br>
+                        Calamba City, Laguna, Philippines
+                      </a>
+                    </address>
+                  </li>
+                  <!-- END_ADDRESS INFORMATION -->
+                  <!-- EMAIL INFORMATION -->
+                  <li class="Footer_hover_Email">
+                    <a href="mailto:cccdci.its@gmail.com" class="Footer_hover_Email">cccdci.its@gmail.com</a>
+                  </li>
+                  <!-- END_EMAIL INFORMATION -->
+                </ul>
+              </ul>
+
+              <div class="container">
+                <div class=""></div>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <ul class="Information_footer">
+                <h3 class="footer_header">Social Media</h3>
+
+                <!-- FACEBOOK INFORMATION -->
+                <ul class="Facebook">
+                  <li class="list_Facebook_logo">
+                    <figure class="social-media-icon">
+                      <a href="https://web.facebook.com/CCCDCI" class="footer_information">
+                        <img src="/img/Facebook.png" alt="Facebook_Logo" width="20" height="20">
+
+                        <!-- <span class="CCC_Information_Society">
+                                            CCC Information Technology Society
+                                        </span> -->
+                      </a>
+                    </figure>
+                  </li>
+
+                  <li class="Footer_hover_Facebook"><a href="https://web.facebook.com/CCCDCI"
+                      class="footer_information">
+                      CCC Information Technology Society </a>
+                </ul>
+                <!-- END_FACEBOOK INFORMATION -->
+
+                <!-- INSTAGRAM INFORMATION -->
+                <ul class="Instagram">
+                  <li class="list_Instagram_logo">
+                    <figure class="social-media-icon">
+                      <a href="https://www.instagram.com/cccdci.its/" class="footer_information"><img
+                          src="/img/Instagram.png" alt="Instagram" width="20" height="20"></a>
+                    </figure>
+                  </li>
+                  <li class="Footer_hover_Instagram"><a href="https://www.instagram.com/cccdci.its/"
+                      class="footer_information">
+                      Information Technology Society</a>
+                  </li>
+                </ul>
+                <!-- END_INSTAGRAM INFORMATION -->
+              </ul>
+            </div>
+            <div class="col-lg-4">
+
+              <ul class="Information_footer">
+                <h3 class="footer_header">
+                  Institution and Department
+                </h3>
+
+                <!-- CCC INSTITUTION -->
+                <ul class="CCC">
+                  <li class="list_CCC_logo">
+                    <figure class="social-media-icon-CCC">
+                      <a href="https://ccc.edu.ph/" class="footer_information"><img src="/img/CCC_Hollowed_Logo.png"
+                          alt="CCC-LOGO" width="30" height="30"></a>
+                    </figure>
+                  </li>
+                  <li class="Footer_hover_CCC">
+                    <a href="https://ccc.edu.ph/" class="footer_information">City College of Calamba</a>
+                  </li>
+                </ul>
+                <!-- END_CCC INSTITUTION -->
+
+                <!-- DCI INSTITUTION -->
+                <ul class="DCI">
+                  <li class="list_DCI_logo">
+                    <figure class="social-media-icon-DCI">
+                      <a href="https://web.facebook.com/CCCDCI" class="footer_information"><img src="/img/DCI_LOGO.png"
+                          alt="DCI-LOGO" width="30" height="30"></a>
+                    </figure>
+                  </li>
+                  <li class="Footer_hover_DCI">
+                    <a href="https://web.facebook.com/CCCDCI" class="footer_information">Department of
+                      Computing
+                      and
+                      Informatics</a>
+                  </li>
+                </ul>
+                <!-- END_DCI INSTITUTION -->
+
+              </ul>
+
+            </div>
+          </div>
+        </div>
+        <hr class="footer_hr">
+        <!-- FOOTER -->
+
+        <p class="ITSFooter">
+          Information Technology Society 2008 - City College of Calamba
+        </p>
+      </div>
+  </footer>
+
+
+</body>

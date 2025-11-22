@@ -1,0 +1,371 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "League Spartan";
+  background-color: #aa062d;
+  background-image: url(img/BG_Dark.png);
+  background-size: contain;
+  background-repeat: repeat-x;
+}
+
+.Margin {
+  margin-left: 150px;
+  margin-right: 150px;
+}
+
+/*Navigation Bar*/
+div.Nav {
+  width: 100%;
+  display: block;
+  margin-left: 0px;
+  margin-right: 0px;
+
+  padding: 0;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 1px;
+
+  z-index: 100;
+  background: linear-gradient(180deg, #60061b 0%, rgba(96, 6, 27, 0) 100%);
+  transition: top 100s;
+}
+.logo {
+  margin: 0rem 0rem 0 0rem;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.navbar-brand {
+  padding: 0;
+}
+.navbar-nav {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.ms-auto {
+  margin-bottom: 30px;
+}
+
+.container-fluid {
+  padding: 0 125px;
+}
+.Nav_Content {
+  /* margin-left: 100px;
+  margin-right: 100px; */
+  display: flex;
+  width: 100%;
+  height: 100%;
+  /* background-color: #60061b; */
+}
+
+.Nav_Content li a {
+  text-decoration: none;
+  transition: all 0.4s;
+  padding: 10px 20px 5px 20px;
+}
+
+ul.Nav_List {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  text-align: center;
+  border-radius: 4px;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+li.Nav_Item {
+  display: flex;
+}
+ul li.Nav_Item {
+  margin: 0;
+  margin: 1.5625rem 3rem 3.125rem 3rem;
+}
+
+ul li#Nav_Item_End {
+  margin: 1.5625rem 0rem 3.125rem 6rem;
+}
+.Nav_Content li a,
+.Nav_Item li a,
+#Nav_Item_End li a {
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  color: #f4f4f4;
+  padding: 10px 20px 5px 20px;
+}
+
+.Nav_Item_End li a {
+  padding: 0;
+  margin: 0;
+}
+
+.Nav_Content li a:hover,
+.Nav_Content li a:focus {
+  color: #cdcdcd;
+  border: 3rem;
+  background-color: inherit;
+  /* padding: 10px 20px 5px 20px; */
+  box-shadow: 0px 1px 5px 2px rgba(0, 0, 0, 0.25) inset;
+
+  border-radius: 40rem;
+  flex-shrink: 0;
+}
+
+.Nav_Item li a:hover,
+.Nav_Item li a:focus,
+#Nav_Item_End li a:hover,
+#Nav_Item_End li a:focus {
+  color: #cdcdcd;
+  border: 3rem;
+  background-color: inherit;
+  /* padding: 10px 20px 5px 20px; */
+  box-shadow: 0px 1px 5px 2px rgba(0, 0, 0, 0.25) inset;
+  /*set border radius*/
+  border-radius: 40rem;
+  flex-shrink: 0;
+}
+
+.Nav_Content li a.Nav_Active {
+  color: #60061b;
+  background: inherit;
+  padding: 10px 20px 5px 20px;
+  box-shadow: 0px 1px 5px 2px rgba(0, 0, 0, 0.25) inset;
+
+  border-radius: 40rem;
+  transition: all 0.1s;
+}
+/* END_Navigation Bar*/
+
+/* <!-- ITS_SHOP_START --> */
+.ITS_Shop_Background {
+  background-color: #f4f4f4;
+  width: 100%;
+  height: 50%;
+}
+.ITS_Shop_Title {
+  /* color: #ffffff; */
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 100px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 20px; /* 133.333% */
+}
+.ITS_Shop_Subtitle {
+  /* color: #ffffff; */
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 133.333% */
+}
+.Shop_Now_Button {
+  font-family: "League Spartan";
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  color: #f4f4f4;
+  padding: 20px 44px 20px 44px;
+  border: none;
+  font-size: 20px;
+}
+.ITS_Shirt_BL {
+  width: 100%;
+  height: auto;
+}
+/* <!-- ITS_SHOP_END --> */
+
+/* SHOPPING CORNER */
+.First_Container_ITSShop {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.First_White_Container_Image {
+  height: fit-content;
+  width: fit-content;
+  object-fit: cover;
+}
+.ITS_Shop_Title,
+.ITS_Shop_Subtitle {
+  margin-top: 5%;
+  text-align: center;
+}
+.Shop_Now_Button {
+  background: linear-gradient(326deg, #ff003d 18.69%, #d9d9d9 145.24%);
+}
+.Shop_Now_Button:hover {
+  background: linear-gradient(326deg, #ff003d 50.69%, #d9d9d9 200.24%);
+  box-shadow: 0px 4px 21px 8px rgba(255, 0, 61, 0.5);
+}
+.Shop_Now_Button_Link {
+  text-decoration: none;
+  color: #f4f4f4;
+}
+.Gray_Container {
+  background-color: #333;
+  width: 100%;
+  height: 50%;
+}
+.Gray_Container_Title {
+  color: #fff;
+  font-family: "League Spartan";
+  font-size: 70px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  padding-top: 2rem;
+}
+.First_White_Container {
+  width: 312px;
+  height: 312px;
+  background: #fff;
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+}
+.Second_White_Container {
+  width: fit-content;
+  height: fit-content;
+  background: #fff;
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+}
+.Third_White_Container {
+  width: 313px;
+  height: 312px;
+  background: #fff;
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+}
+/*Bootstrap*/
+.card {
+  margin: 0 0 3rem 2rem;
+}
+.Coming_Soon {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  padding: 130px 0 0 0;
+}
+
+.Coming_Soon_Container {
+  width: 313px;
+  height: 312px;
+  background: #fff;
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+}
+
+.Container_Shop {
+  background: #f4f4f4;
+  width: fit-content;
+  height: 30rem;
+  border: 1px solid #fc0000;
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+}
+.Container_Shop_2 {
+  background: #f4f4f4;
+  width: 312px;
+  height: 30rem;
+  border: 1px solid #fc0000;
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+}
+.CONTAINER_IMAGE {
+  display: block;
+  align-items: center;
+}
+.Black_Tshirt_Margin {
+  margin: 0 0 0 0;
+}
+.Container_title {
+  text-align: center;
+  margin: 0px 0 8px 0;
+}
+.Container_title_BLACK {
+  text-align: center;
+  margin: 10px 0 8px 0;
+}
+.Container_Shop_CART {
+  width: 312px;
+  height: 30rem;
+  background: #f4f4f4;
+}
+#margin_Shop {
+  margin-bottom: 1rem;
+}
+/* <!-- ITS_SHOPPING CORNER_END --> */
+
+/* Mobile Devices */
+@media screen and (max-width: 600px) {
+  .Margin {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .Nav_Content {
+    margin-left: 10px;
+  }
+
+  li {
+    margin: 0px 16px 0 0px;
+  }
+
+  .Header {
+    padding: 1rem;
+  }
+
+  .Title {
+    font-size: 50px;
+  }
+
+  #Subtitle {
+    font-size: 25px;
+  }
+
+  .Emblem {
+    width: 200px;
+    height: 267px;
+  }
+  #footer_margin {
+    margin: 0 2rem 0 0rem;
+  }
+  .H_Promotional {
+    font-size: 40px;
+    margin-top: 10rem;
+    margin-bottom: 1rem;
+  }
+
+  .Vision,
+  .Mission {
+    font-size: 20px;
+    padding-top: 100px;
+  }
+
+  .Head_Vision,
+  .Head_Mission {
+    font-size: 80px;
+  }
+
+  .Img_Promotional {
+    width: 100%;
+  }
+  .ITS_Shop_Title {
+    font-size: 50px;
+  }
+}

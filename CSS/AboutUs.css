@@ -1,0 +1,395 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@900&display=swap");
+
+.back {
+  background-color: #fff;
+}
+
+.Officers {
+  background-image: url(/img/Officers.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+  background-attachment: fixed;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "League Spartan";
+}
+div.Nav {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0px;
+  z-index: 100;
+}
+.Nav_Item a {
+  font-family: "League Spartan", sans-serif; /* Change "Your Font" to your desired font family */
+  font-weight: 600;
+}
+.Header_a {
+  padding: 35rem 0 0 0;
+}
+
+.INTRO_ITS {
+  text-align: center;
+  color: white;
+  font-size: 40px;
+  font-weight: 900;
+  font-family: "League Spartan";
+}
+
+.ITS_OFFICERS {
+  text-align: center;
+  color: white;
+  font-size: 85px;
+  font-weight: 900;
+  font-family: "League Spartan";
+  padding-bottom: 5rem;
+}
+
+b {
+  font-weight: 700;
+}
+/* <!-- ITS BACKGOUND START --> */
+.Background_Info {
+  color: #070707;
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 1.5rem;
+  font-family: "League Spartan";
+  text-align: left;
+}
+/* <!-- end_ITS BACKGOUND START --> */
+/* Mission & Vision */
+.Head_Vision {
+  font-family: "League Spartan", sans-serif;
+  color: #ff003d;
+  font-size: 3.5rem;
+  font-weight: 900;
+  flex-wrap: wrap;
+}
+
+.Vision {
+  font-family: "League Spartan";
+  color: black;
+  font-size: 1.5rem;
+  padding-top: 250px;
+  text-wrap: balance;
+  flex-wrap: wrap;
+  margin-top: -8rem;
+}
+
+.Head_Mission {
+  font-family: "League Spartan", sans-serif;
+  color: #ff003d;
+  font-size: 3.5rem;
+  font-weight: 900;
+  text-align: right;
+  flex-wrap: wrap;
+}
+
+.Mission {
+  font-family: "League Spartan";
+  color: black;
+  font-size: 1.5rem;
+  text-wrap: balance;
+  text-align: right;
+  flex-wrap: wrap;
+}
+/* <!-- ITS VISION AND MISSION END --> */
+.Meet {
+  font-family: "League Spartan", sans-serif;
+  color: #ff003d;
+  font-size: 3rem;
+  font-weight: 900;
+  padding-left: 55px;
+}
+*/ .Officer {
+  font-family: "League Spartan", sans-serif;
+  color: #ff003d;
+  font-size: 4.5rem;
+  font-weight: 900;
+}
+
+/* DCI FACULTY */
+
+.DCI_Fuculty {
+  width: 100%;
+  height: 613px;
+  background-color: #032892;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.DCI_Text {
+  position: absolute;
+
+  z-index: -1;
+}
+
+#H_Faculty {
+  color: #fff;
+  font-weight: 900;
+  font-size: 50px;
+  padding-top: 60%;
+  padding-bottom: 50%;
+}
+
+#Dean_Arlou {
+  align-items: center;
+}
+
+/* <!-- ITS EVENT HIGHLIGHTS	START--> */
+.H_ITS_Highlights {
+  font-size: 70px;
+  margin-bottom: 2rem;
+  margin-top: 10rem;
+  color: #ff003d;
+  font-weight: 900;
+  text-align: center;
+}
+
+h2 {
+  padding-top: 20px;
+  font-size: 2rem;
+  color: #000000;
+}
+
+/*.Description {
+  background-color: #60061b;
+  color: #000000;
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 1.5rem;
+   font-weight: bold; 
+  font-family: "League Spartan";
+}*/
+
+.Description {
+  color: #000000;
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 1rem;
+  font-family: "League Spartan";
+}
+.Img_Eventhigh_Container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.Img_Eventhigh img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.Eventhigh_decription h2 {
+  font-weight: 700;
+}
+/* <!-- ITS EVENT HIGHLIGHTS	END--> */
+.H_ITS_ACHIVEMENTS {
+  font-family: "League Spartan", sans-serif;
+  font-size: 70px;
+  margin-bottom: 2rem;
+  margin-top: 10rem;
+  color: #ff003d;
+  font-weight: 900;
+  text-align: center;
+}
+
+.LIST_ACHIVEMENTS li {
+  font-size: 50px;
+  color: #333333;
+  text-align: center;
+}
+/* <!-- ITS ADVISER AND OFFICERS START--> */
+.H_ITS_ADVISER_AND_OFFICERS {
+  font-size: 70px;
+  color: #ff003d;
+  font-weight: 900;
+  text-align: center;
+}
+ul.ul_OFFICER li {
+  color: #000000;
+}
+.Positions li {
+  font-size: 1.5rem;
+  color: #333333;
+}
+
+.Positions1 ul {
+  font-size: 2rem;
+  color: #333333;
+} /* <!-- ITS ADVISER AND OFFICERS END--> */
+/* <!-- COMMITTEE MEMBERS START--> */
+/*<!-- ITS ORG CHART START --> */
+.Org_Chart {
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  padding: 0 9% 0 9%;
+}
+/*<!-- ITS ORG CHART END --> */
+
+/*<!-- DCI FACULTY START --> */
+.DCI_Profs {
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+}
+/*<!-- DCI FACULTY END --> */
+
+/* <!-- ITS EVENT HIGHLIGHTS	START--> */
+/* <!-- ITS ACHIEVEMENTS	START --> */
+.Achivement_title {
+  color: #ff003d;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 70px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+}
+.TOP_TITLE {
+  color: #ff003d;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.TOP_CONTAINER {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+.Img_Achivement_Container {
+  width: fit-content;
+  height: fit-content;
+}
+.Img_Achive {
+  width: 100%;
+  height: auto;
+}
+.Overlay_TOP {
+  position: absolute;
+  text-align: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.Number_TOP {
+  color: #ff003d;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 150px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin: 0 0 0 0;
+  padding: 1rem 0 0 0;
+}
+.TOP_details {
+  color: #ff003d;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.RANK_TITLE {
+  color: #ff003d;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.RANK_CONTAINER {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.Overlay_RANK {
+  position: absolute;
+  text-align: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.Number_RANK {
+  color: #ff003d;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 150px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin: 0 0 0 0;
+  padding: 1rem 0 0 0;
+}
+.RANK_details {
+  color: #ff003d;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin: 0.5rem 0 0 0;
+}
+/* <!-- ITS ACHIEVEMENTS END -- >  */
+
+@media screen and (max-width: 600px) {
+  .Achivement_title {
+    font-size: 40px;
+  }
+  .H_ITS_Highlights {
+    font-size: 66px;
+  }
+  .ITS_OFFICERS {
+    font-size: 84px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .Achivement_title {
+    font-size: 36px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .Number_TOP {
+    font-size: 110px;
+  }
+  .Number_RANK {
+    font-size: 110px;
+  }
+  .Achivement_title {
+    font-size: 36px;
+  }
+  .H_ITS_Highlights {
+    font-size: 56px;
+  }
+  .ITS_OFFICERS {
+    font-size: 71px;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .ITS_OFFICERS {
+    font-size: 71px;
+  }
+}

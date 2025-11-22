@@ -1,0 +1,1152 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+* {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "League Spartan";
+  background-color: #aa062d;
+  background-image: url(img/BG_Dark.png);
+  background-size: contain;
+  background-repeat: repeat-x;
+}
+
+/* Give Margin */
+.Margin {
+  margin-left: 9.375rem;
+  margin-right: 9.375rem;
+}
+
+.Margin_Nav {
+  margin-left: 3.375rem;
+  /* margin-right: 9.375rem; */
+}
+/*Navigation Bar*/
+div.Nav {
+  width: 100%;
+  display: block;
+  margin-left: 0px;
+  margin-right: 0px;
+
+  padding: 0;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0px;
+
+  z-index: 100;
+  background: linear-gradient(180deg, #60061b 0%, rgba(96, 6, 27, 0) 100%);
+  transition: top 1s;
+  font-family: "League Spartan";
+}
+
+.navbar-toggler {
+  background-color: rgb(255, 255, 255);
+}
+.logo {
+  margin: 0rem 0rem 0 0rem;
+  display: flex;
+  /* justify-content: center; */
+  width: 100%;
+}
+.navbar-brand {
+  padding: 0;
+  /* margin: 0rem 0rem 0 9.375rem; */
+}
+.navbar-nav {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.ms-auto {
+  margin-bottom: 18px;
+  margin-top: 7px;
+}
+
+.container-fluid {
+  padding: 0 18px 0 125px;
+}
+.Nav_Content {
+  /* margin-left: 100px;
+  margin-right: 100px; */
+  display: flex;
+  width: auto;
+  height: 100%;
+  /* background-color: #60061b; */
+}
+
+.Nav_Content li a {
+  text-decoration: none;
+  transition: all 0.4s;
+  padding: 10px 20px 5px 20px;
+  font-family: "League Spartan";
+}
+
+ul.Nav_List {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  text-align: center;
+  border-radius: 4px;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+li.Nav_Item {
+  display: flex;
+}
+ul li.Nav_Item {
+  margin: 0;
+  /* margin: 1.5625rem 8rem 3.125rem 0rem; */
+  margin: 1.5625rem 5rem 3.125rem 5rem;
+}
+
+ul li#Nav_Item_End {
+  /* margin: 1.5625rem 8rem 3.125rem 0rem; */
+  margin: 1.5625rem 5rem 3.125rem 5rem;
+}
+.Nav_Content li a,
+.Nav_Item li a,
+#Nav_Item_End li a {
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  color: #f4f4f4;
+  padding: 10px 20px 5px 20px;
+}
+
+.Nav_Item_End li a {
+  padding: 0;
+  margin: 0;
+}
+
+.Nav_Content li a:hover,
+.Nav_Content li a:focus {
+  color: #cdcdcd;
+  border: 3rem;
+  background-color: inherit;
+  /* padding: 10px 20px 5px 20px; */
+  box-shadow: 0px 1px 5px 2px rgba(0, 0, 0, 0.25) inset;
+
+  border-radius: 40rem;
+  flex-shrink: 0;
+}
+
+.Nav_Item li a:hover,
+.Nav_Item li a:focus,
+#Nav_Item_End li a:hover,
+#Nav_Item_End li a:focus {
+  color: #cdcdcd;
+  border: 3rem;
+  background-color: inherit;
+  /* padding: 10px 20px 5px 20px; */
+  box-shadow: 0px 1px 5px 2px rgba(0, 0, 0, 0.25) inset;
+  /*set border radius*/
+  border-radius: 40rem;
+  flex-shrink: 0;
+}
+
+.Nav_Content li a.Nav_Active {
+  color: #60061b;
+  background: inherit;
+  padding: 10px 20px 5px 20px;
+  box-shadow: 0px 1px 5px 2px rgba(0, 0, 0, 0.25) inset;
+
+  border-radius: 40rem;
+  transition: all 0.1s;
+}
+.Image_icon {
+  width: 20px;
+  height: 30px;
+}
+/* END_Navigation Bar*/
+
+/* Home Page ITS*/
+
+.Header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0 0 0 0rem;
+}
+.Title {
+  font-size: 5.7rem;
+  font-weight: 900;
+  margin-bottom: 0;
+  color: #f4f4f4;
+  line-height: 6rem;
+  padding-top: 8rem;
+  padding-left: 1rem;
+}
+#Subtitle {
+  font-size: 2.5rem;
+  background: linear-gradient(
+    90deg,
+    rgba(244, 244, 244, 0.96) 0.1%,
+    #ff003d 99.98%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 0;
+}
+
+.Emblem {
+  filter: drop-shadow(9px 21px 14px rgba(0, 0, 0, 0.5));
+  background-size: contain;
+}
+.Header_Container {
+  width: 100%;
+}
+#Header_VLines {
+  position: absolute;
+  top: 2%;
+  left: 3%;
+  z-index: -1;
+  width: 100%;
+  height: auto;
+}
+.VLine_Container {
+  width: fit-content;
+  height: fit-content;
+}
+/* Feature */
+
+#Margin_Features {
+  padding-right: 8rem;
+}
+.col-xl-6 {
+  margin-bottom: 4rem;
+}
+
+.Features {
+  display: flex;
+  flex-direction: row;
+}
+
+.Feature_Title {
+  color: #fff;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 70px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  margin-top: 9rem;
+  margin-bottom: 5rem;
+}
+.Feature_Video {
+  width: 100%;
+  height: 98%;
+  object-fit: cover;
+}
+.Video_Container {
+  width: fit-content;
+}
+.Video_Title {
+  color: #fff;
+  font-family: "League Spartan";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+}
+.Article_Container {
+  width: fit-content;
+}
+
+.First_Container {
+  width: 100%;
+  height: 171px;
+  flex-shrink: 0;
+  background-color: #fff;
+  filter: drop-shadow(0px 4px 21px rgba(96, 6, 27, 0.5));
+  margin: 0.3rem 0 1.5rem 0;
+}
+
+.First_Container_Row {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+}
+
+.First_Container_Title {
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  margin: 2rem 0rem 1rem 2rem;
+}
+
+.First_Container_SubTitle {
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+}
+.First_Container_Image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.First_Container_Inner {
+  width: 60%;
+  height: 100%;
+}
+.Read_Article {
+  color: rgba(255, 0, 61, 0.5);
+  font-family: "League Spartan";
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin: 0 0 0 32px;
+}
+.Read_Link {
+  text-decoration: none;
+  color: rgba(255, 0, 61, 0.5);
+}
+.Read_Link:hover,
+.Read_Article:hover {
+  color: #ff003d;
+}
+.Arrow {
+  vertical-align: middle;
+  transition: 0s ease; /* Adding transition for smooth animation */
+}
+
+.Read_Link:hover .Arrow {
+  transform: translateX(
+    1rem
+  ); /* Move the arrow 5 pixels to the right on hover */
+}
+
+.Read_Link:hover .ArrowPath {
+  fill: #ff003d; /* Change the SVG color on hover */
+}
+.Container_Diamond {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Diamond {
+  background: linear-gradient(326deg, #ff003d 18.69%, #d9d9d9 145.24%);
+  box-shadow: 0px 4px 21px 8px rgba(255, 0, 61, 0.5);
+  width: 46.884px;
+  height: 46.884px;
+  transform: rotate(44.527deg);
+  flex-shrink: 0;
+  /* margin: 3rem 0 0 0; */
+}
+
+.First_Container_Second_Inner {
+  width: 40%;
+}
+.Second_Container {
+  width: 100%;
+  height: 171px;
+  flex-shrink: 0;
+  background-color: #fff;
+  filter: drop-shadow(0px 4px 21px rgba(96, 6, 27, 0.5));
+  margin: 0 0 0 0rem;
+}
+.Second_Container_Row {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+}
+.Second_Container_Title {
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  margin: 2rem 0rem 1rem 2rem;
+}
+.Second_Container_SubTitle {
+  color: #ff003d;
+  font-family: "League Spartan";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+}
+
+.Second_Container_Image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.Read_Article {
+  color: rgba(255, 0, 61, 0.5);
+  font-family: "League Spartan";
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.bi {
+  display: inline-block;
+  vertical-align: 0.01em;
+}
+
+#Feature_VLines {
+  position: absolute;
+  top: 218.5%;
+  left: -0.55%;
+  z-index: -1;
+}
+
+/* END_FEATURE */
+
+/* <!-- Promotional  --> */
+.Promotional {
+  margin-top: -14.4%;
+}
+.Promotional_VLine {
+  position: absolute;
+  top: 106.8%;
+  left: 3%;
+  z-index: 1;
+}
+.Container_White {
+  width: 100%;
+  height: 714px;
+  background-color: #f4f4f4;
+  flex-shrink: 0;
+}
+.owl-carousel .item {
+  text-align: center; /* Center the content horizontally */
+}
+
+.Image_Promotional {
+  display: block; /* Set the image as a block-level element */
+  margin: 0 auto; /* Auto margins to center the image */
+  /* Additional styles for image if needed */
+}
+
+.H_Promotional {
+  font-size: 4.8rem;
+  margin-bottom: 2rem;
+  margin-top: 20rem;
+  padding: 5rem 0 0 0;
+  color: #aa062d;
+  text-align: center;
+  color: #ff003d;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 70px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+}
+
+.Figure_Container {
+  padding-bottom: 4rem;
+}
+
+.Image_Promotional {
+  display: contents;
+  align-items: center;
+  justify-content: center;
+  background: lightgray -335.451px -56.246px / 166.86% 167.24% no-repeat;
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+  display: auto;
+  margin-left: auto;
+  left: 50%;
+  margin-right: auto;
+  /* width: 600px;
+  height: 437px; */
+}
+/* <!-- END Promotional  --> */
+
+/*FEATURE*/
+.Container_Feature {
+  position: relative;
+}
+.CCC_Outline_Space {
+  padding: 0;
+  margin: 0;
+  background: rgb(170, 6, 45);
+  background: rgb(170, 6, 45);
+  background: linear-gradient(
+    180deg,
+    rgba(170, 6, 45, 1) 43%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+.Container_Blue {
+  position: relative;
+
+  width: 100%;
+  height: fit-content;
+  background-color: #00144d;
+  top: 0rem;
+}
+.AboutUS_Container {
+  width: 100%;
+  height: 100%;
+}
+.AboutUS_Image_Container {
+  display: block;
+  position: relative;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+}
+.AboutUS_Image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.Overlay_AboutUS {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 0, 61, 0.504);
+  display: flex;
+  justify-content: center; /* Horizontally center content */
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3 ease;
+}
+.Image_Text_AboutUs {
+  color: #fff;
+  text-align: center;
+  text-shadow: 0px 5px 4px #000;
+  font-family: "League Spartan";
+  font-size: 60px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.AboutUS_Image_Container:hover .Overlay_AboutUS {
+  opacity: 1;
+}
+#col-lg-4-Padding {
+  padding: 0 12px 0 12px;
+  margin: 1rem 0 0 0;
+}
+#col-lg-12-width {
+  padding: 0 12px;
+}
+.Academics_Container {
+  width: 100%;
+  height: 100%;
+}
+.Academics_Image_Container {
+  display: block;
+  position: relative;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+}
+.Academics_Image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.Overlay_Academics {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 0, 61, 0.504);
+  display: flex;
+  justify-content: center; /* Horizontally center content */
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3 ease;
+}
+.Image_Text_Academics {
+  color: #fff;
+  text-align: center;
+  text-shadow: 0px 5px 4px #000;
+  font-family: "League Spartan";
+  font-size: 50px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.Academics_Image_Container:hover .Overlay_Academics {
+  opacity: 1;
+}
+.ITS_Shop_Container {
+  width: 100%;
+  height: fit-content;
+  margin-top: 1.5rem;
+  padding-bottom: 10rem;
+}
+.ITS_Shop_Image_Container {
+  display: block;
+  position: relative;
+  cursor: pointer;
+  width: 100%;
+}
+.ITS_Shop_Image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.Overlay_ITS_Shop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 0, 61, 0.504);
+  display: flex;
+  justify-content: center; /* Horizontally center content */
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3 ease;
+}
+.Image_Text_ITS_Shops {
+  color: #fff;
+  text-align: center;
+  text-shadow: 0px 5px 4px #000;
+  font-family: "League Spartan";
+  font-size: 80px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.ITS_Shop_Image_Container:hover .Overlay_ITS_Shop {
+  opacity: 1;
+}
+/*FEATURE END*/
+
+/* JOIN THE FAM START */
+.Join_Container {
+  width: 100%;
+  height: fit-content;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+}
+.Inner_second {
+  width: 100%;
+  height: fit-content;
+  position: relative;
+}
+.col-lg-7 {
+  padding: 0;
+}
+
+.Invite {
+  width: 100%;
+}
+
+.first {
+  width: 100%;
+}
+
+.second {
+  width: 100%;
+  margin: 4rem 2rem 0 0;
+  text-align: center;
+  padding-bottom: 2rem;
+}
+
+.Join {
+  font-size: 70px;
+  color: #00144d;
+  font-weight: bolder;
+}
+
+.Encourage {
+  color: #000;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin: 3rem 0 0 0;
+}
+
+.Apply {
+  color: #ffff;
+  text-align: center;
+  font-family: "League Spartan";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  height: 50px;
+  width: 220px;
+  background: linear-gradient(326deg, #ff003d 18.69%, #d9d9d9 145.24%);
+  border: none;
+  margin: 4rem 0 0 0;
+}
+.Apply:hover {
+  background: linear-gradient(326deg, #ff003d 50.69%, #d9d9d9 200.24%);
+  box-shadow: 0px 4px 21px 8px rgba(255, 0, 61, 0.5);
+}
+.Gray_Containerhome {
+  width: 500px;
+  height: 500px;
+  color: hsla(0, 0%, 20%, 0.286);
+}
+.popup {
+  width: 380px;
+  background: #ffff;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.1);
+  text-align: center;
+  padding: 30px 30px 30px 30px;
+
+  color: #333;
+  visibility: hidden;
+  transition: transform 0.4s, top 0.4s;
+  transform-origin: center;
+}
+
+.open-popup {
+  visibility: visible;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.popup h1 {
+  font-family: "League Spartan";
+  font-size: 500;
+  font-weight: 500;
+
+  color: #ff003c;
+  margin: 30px 0 10px;
+}
+
+.popup button {
+  width: 50%;
+  padding: 10px 0;
+  background: #ff003d;
+  color: #ffff;
+  border: 0;
+  outline: none;
+  font-size: 20px;
+  background: linear-gradient(326deg, #ff003d 18.69%, #d9d9d9 145.24%);
+  cursor: pointer;
+  /* box-shadow: 0px 4px 21px 8px rgba(255, 0, 61, 0.5); */
+}
+.OK:hover {
+  box-shadow: 0px 4px 21px 8px rgba(255, 0, 61, 0.5);
+  font-size: 20px;
+}
+/* JOIN THE FAM END */
+/* FOOTER */
+.col-lg-4 {
+  padding: 0;
+}
+.Footer_container {
+  width: 100%;
+}
+div.container {
+  width: 100%;
+  padding: 0;
+}
+
+.Contact_information {
+  width: 100%;
+  height: 100%;
+  background-size: auto;
+  background-repeat: repeat-x;
+  /* flex-wrap: wrap; */
+  text-wrap: balance;
+
+  /* background-image: url(img/Footer_background.png); */
+}
+.Home_Footer {
+  background-color: #00144d;
+}
+.ITS_Shop_Footer {
+  background-color: #333;
+}
+.AboutUS_Academics_Footer {
+  background-color: #fff;
+  text-decoration: #000;
+}
+.AboutUS_Academics_Footer {
+  color: black !important; /* Set text color to black */
+}
+
+.AboutUS_Academics_Footer h3.footer_header,
+ul.Address {
+  color: black; /* Set header text color to black */
+}
+
+.AboutUS_Academics_Footer {
+  color: black; /* Set header text color to black */
+}
+
+.footer_header {
+  font-weight: normal;
+  color: white;
+  width: fit-content;
+  margin: 1rem 0 0 0;
+}
+.AboutUS_Academics_Footer ul li {
+  color: #000;
+}
+ul li {
+  list-style: none;
+  margin: 25px 15px 50px 15px;
+  padding: 0;
+  color: #f4f4f4;
+}
+ul li a#AboutUS_Academics_Footer_ColorFont {
+  color: #000000;
+}
+li.Information_footer {
+  margin: 0 0 0 0rem;
+}
+ul.Information_footer {
+  padding: 0;
+  width: 100%;
+  margin: 0 0 0 0rem;
+}
+ul li a {
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  color: #f4f4f4;
+  /* padding: 10px 20px 5px 20px; */
+}
+
+ul li a.footer_information {
+  padding: 0;
+}
+.Footerlogo {
+  width: 30px;
+  height: auto;
+  margin-left: 110px;
+}
+.social-media-icon {
+  margin: 20px 0px 0 0;
+  display: inline-block;
+}
+
+.social-media-icon-CCC {
+  margin: 17px 0px 0 0;
+  display: inline-block;
+}
+
+.social-media-icon-DCI {
+  margin: 15px 0px 0 0;
+  display: inline-block;
+}
+ul.Footer_list {
+  padding: 0px 8px 8px 8px;
+  list-style: none;
+}
+ul li a.footer_information {
+  list-style-type: none;
+  /* margin: 25px 15px 50px 15px; */
+  padding: 0;
+  color: #f4f4f4;
+  text-align: start;
+  width: 100%;
+}
+
+address {
+  text-decoration: none;
+  font-family: "League Spartan";
+  font-style: normal;
+}
+.Address {
+  padding: 0;
+  margin: 15px 0 0 0;
+  width: fit-content;
+}
+.AAddress {
+  color: #f4f4f4;
+  margin: 15px 0 0 0;
+  padding: 0;
+  text-align: left;
+}
+.Footer_hover_Address {
+  padding: 0;
+  margin-left: 0;
+}
+
+.Footer_hover_Email {
+  padding: 0;
+  margin: 10px 0px 0 0px;
+}
+
+.Footer_list {
+  margin: 0 10px 0 0px;
+  padding: 0;
+}
+
+li.Footer_hover a:hover {
+  text-decoration: none;
+}
+/* .Footer_list {
+  display: flex;
+  flex-direction: row;
+  text-align: left;
+  list-style-type: none;
+} */
+.row {
+  margin: 0;
+}
+
+ul.Facebook {
+  display: flex;
+  flex-direction: row;
+  align-content: center;
+  padding-left: 0;
+  list-style: none;
+  text-decoration: none;
+  margin: 0.9rem 0 4rem 0;
+  width: auto;
+}
+
+li.list_Facebook_logo {
+  padding: 0;
+  margin: 0;
+}
+
+li.Footer_hover_Facebook {
+  /* padding-top: 10px; */
+  /* margin-top: 10px; */
+  /* margin-bottom: 0%; */
+  margin: 25px 0 0 15px;
+}
+
+.CCC_Information_Society {
+  padding: 10px 0 0 0;
+}
+
+ul.Instagram {
+  display: flex;
+  flex-direction: row;
+  padding-left: 0;
+}
+
+li.list_Instagram_logo {
+  padding: 0;
+  margin: 0;
+}
+
+.Footer_hover_Instagram {
+  padding: 0;
+  margin: 25px 0 0 15px;
+}
+
+ul.CCC {
+  display: flex;
+  flex-direction: row;
+  padding: 0;
+  margin: 0.9rem 0 1rem 0;
+}
+
+li.list_CCC_logo {
+  padding: 0;
+  margin: 0;
+}
+
+ul li ul li ul li.Footer_hover_CCC {
+  padding: 0;
+  margin-top: 7px;
+}
+
+ul.DCI {
+  display: flex;
+  flex-direction: row;
+  padding-left: 0;
+  width: auto;
+}
+
+a.Footer_hover_DCI {
+  text-decoration: none;
+  display: inline-block;
+  text-align: start;
+}
+
+li.list_DCI_logo {
+  padding: 0;
+  margin: 0;
+}
+
+.Footer_hover_DCI {
+  padding: 0;
+  margin: 22.5px 0 0 15px;
+}
+hr.footer_hr {
+  color: white;
+  size: 4px;
+  opacity: 1;
+}
+hr.footer_hr_black {
+  color: rgb(0, 0, 0);
+  size: 4px;
+  opacity: 1;
+}
+
+.ITSFooter {
+  display: block;
+  text-align: center;
+  font-size: small;
+  margin: 0;
+  padding: 0 1rem;
+  color: #f4f4f4;
+}
+
+.ITSFooter_black {
+  display: block;
+  text-align: center;
+  font-size: small;
+  margin: 0;
+  padding: 0 1rem;
+  color: #000000;
+}
+
+/* END OF THE FOOTER */
+
+/* Mobile Devices */
+@media screen and (max-width: 600px) {
+  .Margin {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  .container-fluid {
+    padding: 0;
+    margin: 0 2rem 0 2rem;
+  }
+
+  .Nav_Content {
+    margin-left: 10px;
+  }
+
+  ul li.Nav_Item {
+    margin: 0;
+    /* margin: 1.5625rem 8rem 3.125rem 0rem; */
+    margin: 1.5625rem 2rem 3.125rem 2rem;
+  }
+
+  ul li#Nav_Item_End {
+    /* margin: 1.5625rem 8rem 3.125rem 0rem; */
+    margin: 1.5625rem 0rem 3.125rem 2rem;
+  }
+
+  li {
+    margin: 0px 16px 0 0px;
+  }
+
+  .Header {
+    padding: 1rem;
+  }
+
+  .Title {
+    font-size: 40px;
+    line-height: 3rem;
+    padding: 0;
+  }
+
+  #Subtitle {
+    font-size: 25px;
+    padding: 0;
+  }
+
+  .Emblem {
+    width: 200px;
+    height: 267px;
+  }
+
+  .H_Promotional {
+    font-size: 40px;
+    margin-top: 10rem;
+    margin-bottom: 1rem;
+  }
+
+  .Vision,
+  .Mission {
+    font-size: 20px;
+    padding-top: 100px;
+  }
+
+  .Head_Vision,
+  .Head_Mission {
+    font-size: 80px;
+  }
+
+  .Img_Promotional {
+    width: 66%;
+  }
+
+  #footer_margin {
+    margin: 0 2rem 0 0rem;
+  }
+
+  #Features_Margin {
+    padding: 0 0 0 0;
+  }
+
+  .Article_Container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .First_Container,
+  .Second_Container {
+    width: 100%;
+    margin: 1rem 0;
+  }
+
+  .Second_Container_SubTitle {
+    color: #ff003d;
+    font-family: "League Spartan";
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: normal;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .Header_VLines {
+    width: 320px;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .Margin {
+    margin: 0;
+  }
+}
+@media screen and (max-width: 1400px) {
+  .Img_Promotional {
+    width: 66%;
+  }
+  #Margin_Features {
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .popup {
+    width: 315px;
+  }
+}

@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "League Spartan";
+  background-color: #aa062d;
+  background-image: url(img/BG_Dark.png);
+  background-size: contain;
+  background-repeat: repeat-x;
+}
+
+h1 {
+  color: #333;
+  font-weight: 900;
+  font-size: 100px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.orderbutton {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(326deg, #ff003d 18.69%, #d9d9d9 145.24%);
+  color: white;
+}
+
+.orderbutton:hover {
+  background: linear-gradient(326deg, #ff003d 50.69%, #d9d9d9 200.24%);
+  box-shadow: 0px 4px 21px 8px rgba(255, 0, 61, 0.5);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.First_White_Container {
+  display: inline-block;
+  width: 312px;
+  height: 312px;
+  background: #fff;
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+}
+.Second_White_Container {
+  display: inline-block;
+  width: 312px;
+  height: 312px;
+  background: #fff;
+  margin-left: 10px;
+
+  box-shadow: 0px 4px 21px 13px rgba(0, 0, 0, 0.25);
+}
+
+.First_White_Container_Image {
+  height: fit-content;
+  width: fit-content;
+  object-fit: cover;
+}
+.First_White_Container_Image_Tote {
+  height: 312px;
+  width: 312px;
+}
+.First_White_Container_Tote {
+  height: 312px;
+  width: 312px;
+}
+
+.margin_Shop {
+  display: flex;
+  justify-content: center;
+  margin-top: 5px;
+}
+
+.container_Shop {
+  background: #fff;
+  width: 100%;
+  height: fit-content;
+}
+
+.ITSShop_Container {
+  padding: 0;
+  width: max-content;
+}
+
+#ToteImage {
+  height: 312px;
+  width: 312px;
+}
+
+@media screen and (max-width: 435px) {
+  .First_White_Container,
+  .Second_White_Container {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    display: flex;
+  }
+
+  .First_White_Container_Image,
+  #ToteImage {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 760px) {
+  .First_White_Container,
+  .Second_White_Container {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    display: flex;
+  }
+
+  .First_White_Container_Image,
+  #ToteImage {
+    width: 100%;
+    height: auto;
+  }
+}
